@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+@import "@fontsource/cinzel/600.css";
+@import "@fontsource/cinzel/700.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+
+@theme {
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Cinzel", "Trajan Pro", "Book Antiqua", Georgia, serif;
+
+  /* saciv palette: parchment ink on a night-sea background, brass accents */
+  --color-ink: #efe6cf;
+  --color-gold: #c9a45c;
+  --color-gold-hi: #ecd08a;
+  --color-sea: #0b1522;
+  --color-good: #7fc26b;
+  --color-bad: #e0775f;
+}
+
+:root {
+  --ui-bg: #0f1726;
+  --ui-bg-muted: #141d2d;
+  --ui-bg-elevated: #1a2436;
+  --ui-bg-accented: #22304a;
+  --ui-border: #2c3a52;
+  --ui-text: #efe6cf;
+  --ui-text-muted: #9aa4b6;
+  --ui-text-highlighted: #ecd08a;
+}
+
+html, body, #__nuxt { height: 100%; }
+body { background: var(--color-sea); overflow: hidden; overscroll-behavior: none; }
